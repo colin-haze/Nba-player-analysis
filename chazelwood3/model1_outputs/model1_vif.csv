@@ -1,0 +1,52 @@
+Model,Term,VIF
+Baseline MLR,Age_z,1.232042394099947
+Baseline MLR,Height_cm_z,3.5189679068197175
+Baseline MLR,Weight_kg_z,3.4664317091933787
+Baseline MLR,Years_of_Experience_z,1.5659762458447724
+Baseline MLR,Games_z,1.8052323482083914
+Baseline MLR,Minutes_Per_Game_z,1.7522814571068117
+Baseline MLR,Prior_Career_Injury_Count_z,1.391631526552395
+Baseline MLR,Undrafted,1.1006734509437133
+Baseline MLR,USA_Player,1.0708397365731774
+Baseline MLR,Officially_Signed,1.1740722905762337
+Role and Performance MLR,Age_z,1.3522278289733975
+Role and Performance MLR,Height_cm_z,4.500812054288754
+Role and Performance MLR,Weight_kg_z,3.8822601789638203
+Role and Performance MLR,Years_of_Experience_z,1.671523672678204
+Role and Performance MLR,Previous_Team_Count_z,1.069686907631064
+Role and Performance MLR,Log_AAV_z,1.4063326900187902
+Role and Performance MLR,Contract_Duration_z,2.3436145020957393
+Role and Performance MLR,Games_z,2.1069401708179285
+Role and Performance MLR,Games_Started_z,3.2936245994023663
+Role and Performance MLR,Minutes_Per_Game_z,7.1812493758476945
+Role and Performance MLR,Usage_Percentage_z,1.9558303975888167
+Role and Performance MLR,True_Shooting_Percentage_z,2.2958177191518447
+Role and Performance MLR,Value_Over_Replacement_Player_z,3.294785384996034
+Role and Performance MLR,Box_PlusMinus_z,3.358983715630144
+Role and Performance MLR,Rebounds_Per_Game_z,4.329231314712862
+Role and Performance MLR,Assists_Per_Game_z,6.624853272908673
+Role and Performance MLR,Turnovers_Per_Game_z,8.689310142728306
+Role and Performance MLR,Fouls_Per_Game_z,2.8523147289805593
+Role and Performance MLR,Prior_Career_Injury_Count_z,1.4386993121869474
+Role and Performance MLR,Undrafted,1.1651101818317329
+Role and Performance MLR,USA_Player,1.10382927858202
+Role and Performance MLR,Officially_Signed,1.7802847704753906
+Feature Engineered MLR,Age_z,1.5613247746818315
+Feature Engineered MLR,Height_cm_z,3.6847442059666227
+Feature Engineered MLR,Weight_kg_z,3.615511010186896
+Feature Engineered MLR,Years_of_Experience_z,1.5924906403198376
+Feature Engineered MLR,Games_z,2.191770616442985
+Feature Engineered MLR,Minutes_Per_Game_z,2.558357493917993
+Feature Engineered MLR,Usage_Percentage_z,1.4355795483701508
+Feature Engineered MLR,Prior_Career_Injury_Count_z,1.468936033859275
+Feature Engineered MLR,Value_Over_Replacement_Player_z,3.8592122718878104
+Feature Engineered MLR,Box_PlusMinus_z,2.564840639195696
+Feature Engineered MLR,Age_z_sq,1.2644796770557352
+Feature Engineered MLR,Minutes_Per_Game_z_sq,2.798929148681192
+Feature Engineered MLR,Usage_Percentage_z_sq,1.4197543205016299
+Feature Engineered MLR,MPG_x_Prior_Injury,1.2307338483486552
+Feature Engineered MLR,Usage_x_Prior_Injury,1.2879536436168626
+Feature Engineered MLR,Games_x_MPG,2.6425968234212713
+Feature Engineered MLR,Undrafted,1.1244334771161308
+Feature Engineered MLR,USA_Player,1.1061014728555298
+Feature Engineered MLR,Officially_Signed,1.2040647455473716
